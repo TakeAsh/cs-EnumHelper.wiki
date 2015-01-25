@@ -5,7 +5,7 @@
 
 ## Usage Sample
 ### Definition
-```CSharp
+```csharp
 using System.ComponentModel;
 using TakeAsh;
 
@@ -22,7 +22,7 @@ public enum NewLineCodes {
 ```
 
 ### Binding an enum with description to ComboBox
-```CSharp
+```csharp
 comboBox_NewLineCode_GalleryCategory.ItemsSource = NewLineCodesHelper.ValueDescriptionPairs;
 comboBox_NewLineCode_Gallery.SelectedValue = NewLineCodes.CrLf;
 
@@ -30,7 +30,7 @@ var newLineCode = (NewLineCodes)comboBox_NewLineCode_Gallery.SelectedValue;
 ```
 
 ### XML serializing an enum as attribute
-```CSharp
+```csharp
 using System.Xml;
 using System.Xml.Serialization;
 
