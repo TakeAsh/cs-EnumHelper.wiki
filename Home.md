@@ -47,14 +47,14 @@ var newLineEntities = NewLineCodesHelper.GetAllExtraProperties("Entity");
 ```
 
 ## Properties and Methods
-### EnumHelper&lt;TEnum&gt; class Properties
+### EnumHelper&lt;TEnum&gt; Class Properties
 - string[] Descriptions [get]
 - string[] Names [get]
 - Dictionary&lt;TEnum, string&gt; ValueDescriptionDictionary [get]
 - KeyValuePair&lt;TEnum, string&gt;[] ValueDescriptionPairs [get]
 - TEnum[] Values [get]
 
-### EnumHelper&lt;TEnum&gt; class Methods
+### EnumHelper&lt;TEnum&gt; Class Methods
 - string[] GetAllExtraProperties(string key)
 - string GetAssemblyName()
 - TEnum GetValueFromDescription(string description)
@@ -66,7 +66,7 @@ var newLineEntities = NewLineCodesHelper.GetAllExtraProperties("Entity");
 - string ToDescription(TEnum en)
 - bool TryParse(string value, out TEnum result)
 
-### EnumExtensionMethods class Methods
+### EnumExtensionMethods Class Methods
 - string GetAssemblyName(this Enum en)
 - string GetExtraProperty(this Enum en, string key)
 - string ToDescription(this Enum en)
